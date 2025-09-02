@@ -1,0 +1,23 @@
+<!-- doctor_portal/templates/doctor_portal/loginofdoc.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor Login</title>
+</head>
+<body>
+    <h1>Doctor Login</h1>
+    {% if error %}
+        <p style="color:red">{{ error }}</p>
+    {% endif %}
+    <form method="POST" action="{% url 'doctor_login' %}">
+    {% csrf_token %}
+    <label>Username:</label>
+    <input type="text" name="username">
+    <label>Password:</label>
+    <input type="password" name="password">
+    <button type="submit">Login</button>
+</form>
+
+</body>
+</html>

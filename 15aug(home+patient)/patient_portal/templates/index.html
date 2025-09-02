@@ -1,0 +1,273 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctors Cares - Your Trusted Healthcare Partner</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{% static 'csss/styles.css' %}">
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <a href="{% url 'home' %}" class="logo"><span>D</span>octors <span>C</span>ares.</a>
+
+        <nav class="navbar">
+            <ul>
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#doctor">doctor</a></li>
+                <li><a href="#review">review</a></li>
+                <li><a href="#contact">contact</a></li>
+                <li><a href="#blog">blog</a></li>
+            </ul>
+        </nav>
+
+        <div class="fas fa-bars"></div>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="row">
+            <div class="images">
+                <img src="{% static 'images/home.png' %}" alt="Hospital home illustration">
+            </div>
+            <div class="content">
+                <h1><span>Stay</span> Safe, <span>Stay</span> Healthy.</h1>
+                <p>Providing world-class medical care with compassion, safety, and innovation at the heart of everything we do.</p>
+                <a href="#"><button class="button">read more</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <h1 class="heading">about our facility</h1>
+        <h3 class="title">learn and explore our facility</h3>
+
+        <div class="box-container">
+            <div class="box">
+                <div class="images">
+                    <img src="{% static 'images/about-1.png' %}" alt="Ambulance service">
+                </div>
+                <div class="content">
+                    <h3>ambulance services</h3>
+                    <p>Our 24/7 ambulance services are equipped with advanced life support systems, ensuring rapid and safe transportation during emergencies.</p>
+                    <a href="#"><button class="button">learn more</button></a>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="images">
+                    <img src="{% static 'images/about-2.png' %}" alt="Emergency rooms">
+                </div>
+                <div class="content">
+                    <h3>emergency rooms</h3>
+                    <p>Our emergency rooms are staffed with highly skilled doctors and nurses, ready to provide immediate care for critical conditions 24 hours a day.</p>
+                    <a href="#"><button class="button">learn more</button></a>
+                </div>
+            </div>
+
+            <div class="box">
+                <div class="images">
+                    <img src="{% static 'images/about-3.png' %}" alt="Free checkups">
+                </div>
+                <div class="content">
+                    <h3>free check-ups</h3>
+                    <p>We offer regular free health check-up camps to promote early detection and prevention of common health issues in our community.</p>
+                    <a href="#"><button class="button">learn more</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Doctor Section -->
+    <section id="doctor" class="card">
+        <div class="container">
+            <h1 class="heading">doctors</h1>
+            <h3 class="title">our professional doctors</h3>
+
+            <div class="box-container">
+                <div class="box">
+                    <img src="{% static 'images/doctor-1.jpg' %}" alt="Doctor">
+                    <div class="content">
+                        <a href="#"><h2>Dr. Sarah Johnson</h2></a>
+                        <p>Cardiologist</p>
+                        <div class="icons">
+                            <a href="#" class="fab fa-facebook-f"></a>
+                            <a href="#" class="fab fa-twitter"></a>
+                            <a href="#" class="fab fa-instagram"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="{% static 'images/doctor-2.jpg' %}" alt="Doctor">
+                    <div class="content">
+                        <a href="#"><h2>Dr. Michael Smith</h2></a>
+                        <p>Neurologist</p>
+                        <div class="icons">
+                            <a href="#" class="fab fa-facebook-f"></a>
+                            <a href="#" class="fab fa-twitter"></a>
+                            <a href="#" class="fab fa-instagram"></a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="box">
+                    <img src="{% static 'images/doctor-3.jpg' %}" alt="Doctor">
+                    <div class="content">
+                        <a href="#"><h2>Dr. Emily Davis</h2></a>
+                        <p>Pediatrician</p>
+                        <div class="icons">
+                            <a href="#" class="fab fa-facebook-f"></a>
+                            <a href="#" class="fab fa-twitter"></a>
+                            <a href="#" class="fab fa-instagram"></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Section -->
+    <section id="review" class="review">
+        <h1 class="heading">our patient review</h1>
+        <h3 class="title">what patients say about us</h3>
+
+        <div class="box-container">
+            <div class="box">
+                <i class="fas fa-quote-left"></i>
+                <p>The staff was incredibly supportive and caring during my treatment. I felt safe and well taken care of at all times.</p>
+                <div class="images">
+                    <img src="{% static 'images/img-1.jpg' %}" alt="">
+                    <div class="info">
+                        <h3>James Wilson</h3>
+                        <span>date : Nov 2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-quote-left"></i>
+                <p>The doctors here are knowledgeable and take the time to explain everything. I highly recommend this hospital.</p>
+                <div class="images">
+                    <img src="{% static 'images/img-2.jpg' %}" alt="">
+                    <div class="info">
+                        <h3>Maria Lopez</h3>
+                        <span>date : Nov 2024</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="box">
+                <i class="fas fa-quote-left"></i>
+                <p>The facilities are modern, clean, and well-maintained. I am grateful for the excellent care I received here.</p>
+                <div class="images">
+                    <img src="{% static 'images/img-3.jpg' %}" alt="">
+                    <div class="info">
+                        <h3>David Carter</h3>
+                        <span>date : Nov 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="auth" class="auth-section">
+    <h1 class="heading">Welcome</h1>
+    <h3 class="title">Access your account</h3>
+
+    <div class="row">
+        <div class="images">
+            <img src="{% static 'images/form.png' %}" alt="Login/Register">
+        </div>
+
+        <div class="form-container">
+            <a href="/login/" class="btn">Login</a>
+            <a href="/register/" class="btn btn-alt">Register</a>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Blog Section -->
+    <section id="blog" class="blog">
+        <h1 class="heading">blog</h1>
+        <h3 class="title">Latest health tips and updates</h3>
+
+        <div class="box-container">
+            <div class="box">
+                <img src="{% static 'images/blog 1.png' %}" alt="">
+                <div class="content">
+                    <a href="#"><h2>Diabetes Management</h2></a>
+                    <p>Learn how to manage diabetes effectively through healthy eating, exercise, and regular check-ups.</p>
+                    <a href="#"><button class="button">learn more</button></a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="{% static 'images/blog 2.png' %}" alt="">
+                <div class="content">
+                    <a href="#"><h2>COVID-19 Vaccination</h2></a>
+                    <p>Get the latest information on COVID-19 vaccines, their benefits, and how to stay protected.</p>
+                    <a href="#"><button class="button">learn more</button></a>
+                </div>
+            </div>
+
+            <div class="box">
+                <img src="{% static 'images/blog 3.png' %}" alt="">
+                <div class="content">
+                    <a href="#"><h2>Preventing Epidemics</h2></a>
+                    <p>Understand how to prevent the spread of infectious diseases through hygiene and awareness.</p>
+                    <a href="#"><button class="button">learn more</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+     <a href="{% url 'doctor_login' %}" class="btn btn-doc">Doc's Lounge</a>
+
+
+    <section class="footer">
+        <div class="box">
+            <h2 class="logo"><span>D</span>octors <span>C</span>ares</h2>
+            <p>We are committed to delivering exceptional healthcare services with compassion and integrity. Your health is our top priority.</p>
+        </div>
+
+        <div class="box">
+            <h2 class="logo"><span>S</span>hare</h2>
+            <a href="#">facebook</a>
+            <a href="#">twitter</a>
+            <a href="#">instagram</a>
+            <a href="#">pinterest</a>
+        </div>
+
+        <div class="box">
+            <h2 class="logo"><span>L</span>inks</h2>
+            <a href="#">home</a>
+            <a href="#">about</a>
+            <a href="#">Doctor</a>
+            <a href="#">Review</a>
+            <a href="#">contact</a>
+            <a href="#">blog</a>
+        </div>
+
+        <h1 class="credit">created by <span>AtharVanshika</span> | all rights reserved.</h1>
+    </section>
+
+    <!-- jQuery -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Custom JS -->
+    <script src="{% static 'jss/main.js' %}"></script>
+</body>
+</html>
